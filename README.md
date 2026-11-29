@@ -1,53 +1,70 @@
-### I'm a Fresh Graduate Student.
-- I am currently working on: Personal Project
-- I am currently learning Python, NodeJS, PHP and other Javascript Framework. 
-- I am looking to forward to collaborate. 
-- Fun fact: I Playing Game.
+<div align="center">
 
-#### Languages:
-<img align="left" alt="Python" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
-<img align="left" alt="PHP" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<br/>  
+# Hi, I'm Dappzx 👋
 
-#### Frameworks/Platforms:
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png">
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/laravel/laravel.png">
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png">
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png">  
-<br/> 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Bug+Bounty+Hunter;Smart+Contract+Security;Web3+%26+EVM;One+program+at+a+time%2C+deep.)](https://git.io/typing-svg)
 
-#### Data: 
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/2d218e3aa252dc90eef269b34eeec1fbd15dc07e/topics/sqlite/sqlite.png">
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png">  
-<br />
+**Bug bounty hunter** — I hunt quietly, verify everything with a live PoC, and only file what's real.
 
-#### Tools:
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png">
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/jupyter-notebook/jupyter-notebook.png">
-<br/ >
+📍 Indonesia · 🕐 Asia/Jakarta
 
-### Stats:
+</div>
 
-<!-- thropy -->
-<img src="https://github-profile-trophy.vercel.app/?username=Dappzx&column=7&theme=onedark"/> 
-            </p>
-        </a>
-            <p align="center">
-<!-- source code -->
-<img src="https://github-readme-stats.vercel.app/api/?username=Dappzx&show_icon=true&theme=radical" alt="my github stats" width="420"/>&nbsp;
-            </p>
-         </a>
-           <p align="center">
-<!-- language card -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dappzx&theme=chartreuse-dark&layout=compact" alt=languages" height=165">
-      </p>
-      </a>
-           <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Dappzx&color=brightgreen&style=flat-square" alt="profile_views"/>
+---
+
+### 🎯 What I hunt
+
+- **Smart contracts** — Solidity, EVM chains, Solana programs. Fork PoCs in Foundry before I believe anything.
+- **Web2** — subdomain takeovers, GraphQL, auth/session logic, IDORs, recon at scale.
+- **Quiet areas** — few existing reports, live on-chain state checked first. If it's already known, I move on.
+
+### 🛡️ Platforms
+
+![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=flat-square&logo=hackerone&logoColor=white)
+![Bugcrowd](https://img.shields.io/badge/Bugcrowd-FF6B35?style=flat-square&logo=bugcrowd&logoColor=white)
+![Intigriti](https://img.shields.io/badge/Intigriti-00D1B2?style=flat-square)
+![Immunefi](https://img.shields.io/badge/Immunefi-0A0A0A?style=flat-square)
+![HackenProof](https://img.shields.io/badge/HackenProof-1E40FF?style=flat-square)
+![YesWeHack](https://img.shields.io/badge/YesWeHack-FF2D55?style=flat-square)
+![Mantis](https://img.shields.io/badge/Mantis-7C3AED?style=flat-square)
+![CertiK](https://img.shields.io/badge/CertiK-0EA5E9?style=flat-square)
+
+### ⚔️ Arsenal
+
+**Languages**
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
+**Tools**
+![Foundry](https://img.shields.io/badge/Foundry-FFDB1C?style=flat-square)
+![Nuclei](https://img.shields.io/badge/Nuclei-00D1B2?style=flat-square)
+![Slither](https://img.shields.io/badge/Slither-7C3AED?style=flat-square)
+![Echidna](https://img.shields.io/badge/Echidna-FF6B35?style=flat-square)
+![ffuf](https://img.shields.io/badge/ffuf-0A0A0A?style=flat-square)
+![TruffleHog](https://img.shields.io/badge/TruffleHog-FF2D55?style=flat-square)
+
+### 📊 Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/?username=Dappzx&show_icons=true&theme=radical" alt="my github stats" width="420"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dappzx&theme=chartreuse-dark&layout=compact" alt="languages" height="165"/>
 </p>
-         <br/ >
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Dappzx&column=7&theme=onedark"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dappzx&color=brightgreen&style=flat-square" alt="profile views"/>
+</p>
+
+---
+
+### 📫 Connect
+
+- 𝕏 — [@Vanderibry](https://x.com/Vanderibry)
+- Security reports / bounty contact — wonggumelem144@gmail.com
