@@ -50,8 +50,8 @@
 ### 📊 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/?username=Dappzx&show_icons=true&theme=radical" alt="my github stats" width="420"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dappzx&theme=chartreuse-dark&layout=compact" alt="languages" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dappzx&theme=radical" alt="my github stats" width="420"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dappzx&theme=radical" alt="languages" height="165"/>
 </p>
 
 <p align="center">
