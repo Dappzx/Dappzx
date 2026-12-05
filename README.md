@@ -55,7 +55,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dappzx&column=7&theme=onedark"/>
+  <img src="https://streak-stats.demolab.com/?user=Dappzx&theme=radical" alt="github streak stats"/>
 </p>
 
 <p align="center">
