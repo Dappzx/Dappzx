@@ -66,5 +66,5 @@
 
 ### 📫 Connect
 
-- 𝕏 — [@Vanderibry](https://x.com/Vanderibry)
+- 𝕏 — [@0xDappzx](https://x.com/0xDappzx)
 - Security reports / bounty contact — wonggumelem144@gmail.com
