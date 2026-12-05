@@ -50,6 +50,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Dappzx/Dappzx/output/github-contribution-grid-snake-dark.svg" alt="github contribution grid snake"/>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Dappzx&theme=radical" alt="github streak stats"/>
 </p>
 
