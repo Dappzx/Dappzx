@@ -46,7 +46,7 @@
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dappzx&theme=radical" alt="my github stats" width="420"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dappzx&theme=radical" alt="languages" height="165"/>
+  <img src="https://raw.githubusercontent.com/Dappzx/Dappzx/main/assets/languages-animated.svg" alt="languages" width="420"/>
 </p>
 
 <p align="center">
